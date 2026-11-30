@@ -46,6 +46,7 @@ services:
     environment:
       CONTROL_PLANE_API_KEY: ${PEEK_CONTROL_PLANE_API_KEY:?Set PEEK_CONTROL_PLANE_API_KEY in .env}
       CONTROL_PLAN_TUNNEL_ID: ${PEEK_TUNNEL_ID:?Set PEEK_TUNNEL_ID in .env}
+      MCP_SERVER_URL: http://peek-server:8000/mcp
       LOG_LEVEL: info
       LOG_FORMAT: json
       HOME: /tmp
